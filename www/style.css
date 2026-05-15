@@ -161,3 +161,23 @@ p{
     text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #fff, 0 0 20px #228DFF, 0 0 35px #228DFF, 0 0 40px #228DFF, 0 0 50px #228DFF, 0 0 75px #228DFF;
   }
 }
+
+.text{
+  margin-top: 82vh;
+  color: palevioletred !important;
+  font-size: 40px;
+  text-align: center;
+  width: 100%;
+  display: block;
+}
+@keyframes bounceText {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-15px); }
+  50% { transform: translateY(0); }
+  75% { transform: translateY(-8px); }
+}
+
+#ask-text {
+  display: inline-block;
+  animation: bounceText 2s ease infinite;
+}
